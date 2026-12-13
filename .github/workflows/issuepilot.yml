@@ -14,6 +14,5 @@ jobs:
     steps:
       - uses: adamkuhn1/IssuePilot/action@744d78c2d4d3a0e2629a73d5e90752b667aa0918   # model-v2.0.0
         with:
-          mode: balanced
-        #   mode: strict        # opt in: apply a label above the 95%-precision thresholds (balanced = 90%)
-        #   comment: "true"     # opt in: post one suggestion comment when fairly confident
+          mode: strict
+          comment: "true"
