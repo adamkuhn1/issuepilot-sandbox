@@ -11,6 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: adamkuhn1/IssuePilot/action@0a7393498fff5219f72190fc66e1fa6c08547d7a
+      - uses: adamkuhn1/IssuePilot/action@180c5386a740da0248e5029397c0ad1d20ef8925
         with:
           model-sha256: "0000000000000000000000000000000000000000000000000000000000000000"
