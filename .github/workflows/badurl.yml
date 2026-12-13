@@ -1,0 +1,16 @@
+name: failure-test-badurl
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  triage:
+    if: startsWith(github.event.issue.title, '[badurl]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: adamkuhn1/IssuePilot/action@0a7393498fff5219f72190fc66e1fa6c08547d7a
+        with:
+          model-url: https://github.com/adamkuhn1/IssuePilot/releases/download/model-v2.0.0/does-not-exist.tar.gz

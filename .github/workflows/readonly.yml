@@ -1,0 +1,16 @@
+name: failure-test-readonly
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: read
+  contents: read
+jobs:
+  triage:
+    if: startsWith(github.event.issue.title, '[readonly]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: adamkuhn1/IssuePilot/action@0a7393498fff5219f72190fc66e1fa6c08547d7a
+        with:
+          mode: strict
