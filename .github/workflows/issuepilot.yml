@@ -9,7 +9,6 @@ permissions:
   contents: read     # read the optional .github/issuepilot.yml
 jobs:
   triage:
-    if: "!startsWith(github.event.issue.title, '[')"
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
