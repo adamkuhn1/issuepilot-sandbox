@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: adamkuhn1/IssuePilot/action@744d78c2d4d3a0e2629a73d5e90752b667aa0918   # model-v2.0.0
+      - uses: adamkuhn1/IssuePilot/action@0a7393498fff5219f72190fc66e1fa6c08547d7a   # model-v2.0.0
         with:
           mode: strict
           comment: "true"
