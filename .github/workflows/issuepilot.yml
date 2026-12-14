@@ -15,4 +15,5 @@ jobs:
       - uses: adamkuhn1/IssuePilot/action@760145c5b5b43c9695a981cc924e1ac290142ff3   # model-v2.0.0
         with:
           mode: strict
+          model-sha256: "0000000000000000000000000000000000000000000000000000000000000000"
           comment: "true"
